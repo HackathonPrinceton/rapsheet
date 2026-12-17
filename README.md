@@ -346,10 +346,7 @@ rapsheet/
 
 ## Team
 
-| Name | Focus |
-|---|---|
-| Mrudula ([@mrudulaeluri29](https://github.com/mrudulaeluri29)) | Messaging bot, label matcher, alerts, device record service, device page and audit views |
-| Krutika Anaganti ([@kanagant](https://github.com/kanagant)) | Data pipeline, hidden-death classifier, evaluation and explanations, reports-rising backtest, page explainability views |
+Built together by Mrudula Eluri ([@mrudulaeluri29](https://github.com/mrudulaeluri29)) and Krutika Anaganti ([@kanagant](https://github.com/kanagant)). We designed and built every part as a pair: the data pipeline, the hidden-death classifier and its evaluation, the reports-rising backtest, the messaging bot and label matcher, the device record service, the device page and the Rap Sheet Investigator.
 
 ---
 
